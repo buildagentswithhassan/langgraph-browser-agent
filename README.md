@@ -47,6 +47,8 @@ The Gradio interface will launch in your browser for chatting with the agent.
 
 ## Usage
 
-![langgraph-agent-chat](https://github.com/user-attachments/assets/7a6e85d5-9bc6-4788-9953-74e50f9bc3c8)
+<img width="1920" height="1667" alt="image" src="https://github.com/user-attachments/assets/a6b83823-e8bd-4ca3-82fc-4d8cd104729e" />
+
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/364bea03-4d71-4d87-a6bb-cb24cb075b99" />
 
 
